@@ -1,4 +1,4 @@
-function saveNote() {
+function saveNote() { //NuEVO FORMATO COMMIT
     const noteInput = document.getElementById('noteInput');
     const note = noteInput.value;
     if (note) {
