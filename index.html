@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicación de Notas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Crea un simple UI con título, un input y un botón de guardar -->
+    
+    <h1>Notas</h1>
+    <input type="text" id="noteInput" placeholder="Escribe tu nota aquí">
+    <button onclick="saveNote()">Guardar</button>
+    <p id="contador-caracteres">Caracteres: 0</p>
+    
+    <h2>Filtrar notas:</h2>
+    <input type="text" id="filterInput" placeholder="Busca tus notas...">
+    
+    <div id="notesList"></div>
+    <script src="script.js"></script>
+</body>
+</html>
